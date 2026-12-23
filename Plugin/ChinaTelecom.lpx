@@ -11,10 +11,14 @@ DOMAIN,admarket.21cn.com,REJECT
 DOMAIN,adshows.21cn.com,REJECT
 IP-CIDR,122.229.8.47/32,REJECT,no-resolve
 IP-CIDR,122.229.29.89/32,REJECT,no-resolve
+DOMAIN,bigdata-behaviordata.189.cn,REJECT
+DOMAIN,res-behaviordata-app.189.cn,REJECT
 
 [Rewrite]
 ^https?:\/\/cloud\.189\.cn\/include\/splash\/ reject
 ^https?:\/\/zt-app\.go189\.cn\/zt-app\/welcome\/.*?Animation reject-img
 
+^https?:\/\/w\.189\.cn\/bigdata\/ reject-img
+
 [MITM]
-hostname = cloud.189.cn, zt-app.go189.cn
+hostname = cloud.189.cn, zt-app.go189.cn, w.189.cn
