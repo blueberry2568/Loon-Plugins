@@ -1,11 +1,11 @@
 #!name = X
-#!desc = X 去广告，过滤时间线推广推文
+#!desc = X 去广告，过滤网页版时间线推广推文（App 有证书锁定，不做 MITM）
 #!author = blueberry2568
 #!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/99/d8/e099d857-79d4-9953-5138-c2496707b9e3/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
 #!homepage = https://github.com/blueberry2568/Loon-Plugins
 
 [Script]
-http-response ^https?:\/\/(api\.x\.com|api\.twitter\.com|x\.com|twitter\.com)\/(i\/api\/)?graphql\/ script-path=https://raw.githubusercontent.com/blueberry2568/Loon-Plugins/main/Script/XAdBlock.js, requires-body=true, tag=X去广告
+http-response ^https?:\/\/(x\.com|twitter\.com)\/i\/api\/graphql\/ script-path=https://raw.githubusercontent.com/blueberry2568/Loon-Plugins/main/Script/XAdBlock.js, requires-body=true, tag=X去广告
 
 [MITM]
-hostname = api.x.com, api.twitter.com, x.com, twitter.com
+hostname = x.com, twitter.com
