@@ -1,0 +1,23 @@
+#!name = 中国联通
+#!desc = 中国联通去广告 应用净化
+#!author = ddgksf2013
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/31/a9/9831a9c9-10b2-d431-1b4f-4c7fc4044f1f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg
+#!homepage = https://github.com/ddgksf2013/Rewrite
+
+[Rule]
+DOMAIN-SUFFIX,ad.10010.com,REJECT
+
+[Rewrite]
+^https?:\/\/m\.client\.10010\.com\/search_service\/search\/searchScrollWord response-body-json-jq '.["113000004"]=[]'
+^https?:\/\/m\.client\.10010\.com\/clientIndex\/homefusion\/fuInter response-body-json-jq 'del(.["HomeFusion.backGroundQuery"],.["HomeFusion.bottomLabel"].bottomMallKey)'
+^https?:\/\/m\.client\.10010\.com\/mobileserviceimportant\/customer\/querySmartServicekhd.htm reject
+^https?:\/\/m\.client\.10010\.com\/clientIndex\/api\/v1\/index\/queryIndexExclusiveOffers reject
+^https?:\/\/m\.client\.10010\.com\/clientMyPage\/v\d\/api\/myWallet response-body-json-jq '.data={}'
+^https?:\/\/m\.client\.10010\.com\/clientMyPage\/v\d\/api\/myPoints response-body-json-jq '.data={}'
+^https?:\/\/m\.client\.10010\.com\/clientMyPage\/v\d\/api\/myColorfulRingtone response-body-json-jq '.data={}'
+^https?:\/\/m\.client\.10010\.com\/clientMyPage\/v\d\/api\/newUserInfo response-body-json-jq '.data={}'
+^https?:\/\/m\.client\.10010\.com\/clientMyPage\/v\d\/api\/getDeviceInfo response-body-json-jq '.data={}'
+^https?:\/\/img\.client\.10010\.com\/homejingxuan12\/js\/(pubuliu|1homeView) reject
+
+[MITM]
+hostname = m.client.10010.com, img.client.10010.com
