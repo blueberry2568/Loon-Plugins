@@ -1,0 +1,11 @@
+#!name = google人机验证增强
+#!desc = 解决Google搜索人机验证
+#!author = NobyDa
+#!icon = https://brandlogos.sgp1.digitaloceanspaces.com/png/logos/google-icon-400.png
+#!homepage = https://github.com/NobyDa/Script
+
+[Script]
+http-response ^https:\/\/www\.google\.com(?:\.[a-z]+|)\/(?:search\?(?:|.+?&)q=|$) script-path=https://raw.githubusercontent.com/NobyDa/Script/master/Surge/JS/Google_CAPTCHA.js, requires-body=true, tag=google人机验证增强
+
+[MITM]
+hostname = www.google.com*
