@@ -1,7 +1,7 @@
-#!name = Reddit功能增强@RavelloH 自动翻译
+#!name = Reddit自动翻译
 #!desc = 自动注入 x-reddit-translations 开启 Reddit App 翻译功能
 #!author = RavelloH
-#!icon = https://cdn.simpleicons.org/reddit
+#!icon = https://brandlogos.sgp1.digitaloceanspaces.com/png/logos/reddit-icon-400.png
 #!homepage = https://gist.github.com/RavelloH/68ed0626dae69a1ce7c8ad6887087ea1
 
 [Script]
