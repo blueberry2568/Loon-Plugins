@@ -14,7 +14,6 @@
 | [波点音乐](https://raw.githubusercontent.com/blueberry2568/Loon-Plugins/main/Plugin/BodianMusic.lpx) | 去广告+解锁会员+下载+付费专辑解锁 | WeiGiegie |
 | [X](https://raw.githubusercontent.com/blueberry2568/Loon-Plugins/main/Plugin/X.lpx) | X 去广告，过滤网页版时间线推广推文（App 有证书锁定，不做 MITM） | blueberry2568 |
 | [WPS 签到](https://raw.githubusercontent.com/blueberry2568/Loon-Plugins/main/Plugin/WPS.lpx) | WPS 每日自动签到，每天 10:00 执行 | MaYIHEI |
-| [轻哩](https://raw.githubusercontent.com/blueberry2568/Loon-Plugins/main/Plugin/Qingli.lpx) | 解锁轻哩 Pro 会员 | Muse |
 | [本机开发服务回环](https://raw.githubusercontent.com/blueberry2568/Loon-Plugins/main/Plugin/LocalDeviceLoopback.lpx) | 本机开发工具 IPv4 回环，需要 Loon Build 1007+ | — |
 
 ## 注意
